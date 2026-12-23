@@ -1,0 +1,3 @@
+- three.js: MIT, https://github.com/mrdoob/three.js
+- Fluent Emoji (صور 3D): MIT, Microsoft, https://github.com/microsoft/fluentui-emoji
+- Vazirmatn (الخط): SIL OFL 1.1, https://github.com/rastikerdar/vazirmatn
